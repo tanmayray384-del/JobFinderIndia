@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinderIndia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">JobFinderIndia</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Companies</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">🌙</button>
+    </nav>
+    <div class="clock-container">
+    <h3>🇮🇳 Indian Time (IST)</h3>
+    <h2 id="clock"></h2>
+</div>
+
+    <section class="hero">
+        <h1>Find Your Dream Job</h1>
+        <p>Latest opportunities from all over India</p>
+
+        <input type="text" id="searchInput" placeholder="Search Job...">
+
+        <div class="filters">
+
+            <select>
+                <option>State</option>
+                <option>Odisha</option>
+                <option>Maharashtra</option>
+                <option>Karnataka</option>
+            </select>
+
+            <select>
+                <option>District</option>
+                <option>Khordha</option>
+                <option>Cuttack</option>
+            </select>
+
+            <select>
+                <option>City</option>
+                <option>Bhubaneswar</option>
+                <option>Cuttack</option>
+            </select>
+
+        </div>
+    </section>
+<section class="hero">
+
+<div class="add-job">
+
+<h2>Add New Job</h2>
+
+<input type="text" id="jobTitle" placeholder="Job Title">
+
+<input type="text" id="companyName" placeholder="Company Name">
+
+<input type="text" id="locationName" placeholder="Location">
+
+<button onclick="createJob()">Add Job</button>
+
+</div>
+
+</section>
+    <section class="jobs" id="jobContainer">
+
+        <div class="job-card">
+            <h3>Frontend Developer</h3>
+            <p>Company: TechNova</p>
+            <p>Location: Bhubaneswar</p>
+            <button>Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>UI/UX Designer</h3>
+            <p>Company: DesignHub</p>
+            <p>Location: Bangalore</p>
+            <button>Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>Software Engineer</h3>
+            <p>Company: Infosys</p>
+            <p>Location: Pune</p>
+            <button>Apply Now</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 JobFinderIndia | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

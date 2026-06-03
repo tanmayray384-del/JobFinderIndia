@@ -1,0 +1,179 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#222;
+transition:0.4s;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#2563eb;
+color:white;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+a{
+color:white;
+text-decoration:none;
+}
+
+#themeBtn{
+padding:10px;
+border:none;
+cursor:pointer;
+border-radius:8px;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.hero p{
+margin-bottom:25px;
+}
+
+#searchInput{
+width:60%;
+padding:15px;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+.filters{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.filters select{
+padding:12px;
+border-radius:8px;
+}
+
+.jobs{
+padding:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.job-card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.job-card h3{
+margin-bottom:10px;
+}
+
+.job-card p{
+margin-bottom:8px;
+}
+
+.job-card button{
+margin-top:10px;
+padding:10px 20px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#2563eb;
+color:white;
+}
+
+.dark{
+background:#111827;
+color:white;
+}
+
+.dark nav{
+background:#1f2937;
+}
+
+.dark .job-card{
+background:#1f2937;
+color:white;
+}
+
+.dark footer{
+background:#1f2937;
+}
+.add-job{
+width:80%;
+max-width:700px;
+margin:auto;
+padding:20px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.add-job h2{
+margin-bottom:15px;
+}
+
+.add-job input{
+width:100%;
+padding:12px;
+margin-bottom:10px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.add-job button{
+padding:12px 20px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+.clock-container{
+text-align:center;
+padding:20px;
+margin:20px auto;
+width:300px;
+background:white;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.dark .clock-container{
+background:#1f2937;
+color:white;
+}
